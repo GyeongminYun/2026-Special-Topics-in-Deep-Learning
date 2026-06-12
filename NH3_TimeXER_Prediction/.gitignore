@@ -1,0 +1,21 @@
+# Data (not committed — see README for setup)
+data/
+
+# Model checkpoints (large files)
+results/checkpoints/*.pt
+
+# Prediction cache
+results/_pred_cache/*.npy
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Scaler
+data/scalers/
+
+# OS
+.DS_Store
+Thumbs.db
